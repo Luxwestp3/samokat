@@ -1,0 +1,15 @@
+{
+      "client_id": "https://luxwestp3.github.io/samokat/client.json",
+      "client_name": "Antigravity (mcp-remote)",
+      "redirect_uris": [
+        "http://localhost:3334/oauth/callback"
+      ],
+      "grant_types": [
+        "authorization_code",
+        "refresh_token"
+      ],
+      "response_types": [
+        "code"
+      ],
+      "token_endpoint_auth_method": "none"
+    }
